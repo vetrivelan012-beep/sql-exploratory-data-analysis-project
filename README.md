@@ -22,7 +22,7 @@ The files are in [`datasets/`](datasets). The data model is a star schema: one f
 
 ## Part 1: Exploratory Data Analysis
 
-Scripts in [`scripts/Exploratory Data Analysis`](scripts/Exploratory%20Data%20Analysis):
+Scripts in [`scripts/exploratory data analysis`](scripts/exploratory%20data%20analysis):
 
 | Step | Script | What it explores |
 |---|---|---|
@@ -32,9 +32,9 @@ Scripts in [`scripts/Exploratory Data Analysis`](scripts/Exploratory%20Data%20An
 | 4 | `#4 MEASURES EXPLORATION.sql` | Key measures such as total sales, quantity and number of orders |
 | 5 | `#5 MAGNITUDE ANALYSIS.sql` | Measures compared across dimensions (for example, sales by country or category) |
 
-## Part 2: Advanced Data Analytics
+## Part 2: Advanced Data Analysis
 
-Scripts in [`scripts/advanced data analytics`](scripts/advanced%20data%20analytics):
+Scripts in [`scripts/advanced data analysis`](scripts/advanced%20data%20analysis):
 
 | Step | Script | What it answers |
 |---|---|---|
@@ -53,9 +53,6 @@ The project ends with two reports that bring the earlier analysis together:
 - **Customer report:** consolidates customer metrics and segments in one place
 - **Product report:** consolidates product metrics and performance in one place
 
-## Key Findings
-
-> Add 2 to 3 findings from your reports, for example: the top-selling category, the country with the highest sales, or the share of sales from your top customers.
 
 ## Repository Structure
 
@@ -66,8 +63,8 @@ sql-exploratory-data-analysis-project/
 │   ├── gold.dim_products.csv
 │   └── gold.fact_sales.csv
 ├── scripts/
-│   ├── Exploratory Data Analysis/    # database, dimensions, dates, measures, magnitude
-│   └── advanced data analytics/      # trends, cumulative, performance, part-to-whole,
+│   ├── exploratory data analysis/    # database, dimensions, dates, measures, magnitude
+│   └── advanced data analysis/       # trends, cumulative, performance, part-to-whole,
 │                                     # segmentation, customer and product reports
 ├── LICENSE
 └── README.md
@@ -77,8 +74,8 @@ sql-exploratory-data-analysis-project/
 
 1. Install SQL Server and SQL Server Management Studio (SSMS)
 2. Import the three CSV files from `datasets/` into a database (or restore the gold layer from the [SQL Data Warehouse Project](https://github.com/vetrivelan012-beep/sql-data-warehouse-project))
-3. Run the scripts in `scripts/Exploratory Data Analysis` in order, #1 to #5
-4. Run the scripts in `scripts/advanced data analytics` in order, #1 to #7
+3. Run the scripts in `scripts/exploratory data analysis` in order, #1 to #5
+4. Run the scripts in `scripts/advanced data analysis` in order, #1 to #7
 
 ## Skills Demonstrated
 
