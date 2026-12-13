@@ -34,7 +34,7 @@ Scripts in [`scripts/exploratory data analysis`](scripts/exploratory%20data%20an
 
 ## Part 2: Advanced Data Analysis
 
-Scripts in [`scripts/advanced data analysis`](scripts/advanced%20data%20analysis):
+Scripts in [`scripts/advanced data analysis`](./scripts/advanced%20data%20analysis.):
 
 | Step | Script | What it answers |
 |---|---|---|
